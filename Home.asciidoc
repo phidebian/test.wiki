@@ -1,3 +1,8 @@
 Welcome to the test wiki!
 
 v2
+Before inc
+include::yo.adoc[]
+
+After inc
+
